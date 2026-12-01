@@ -20,3 +20,18 @@ for num in numbers:
 
 print("smallest:", smallest)
 print("count:", count)
+
+
+# Count character occurrences
+
+text = "programming"
+char = "m"
+
+count = 0
+
+for ch in text:
+    if ch == char:
+        count += 1
+
+print("character:", char)
+print("count:", count)
